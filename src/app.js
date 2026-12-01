@@ -1,5 +1,5 @@
-import {conventional,intelligent} from './finance.js?v=20261105-cae-2';
-import {promotions,monthlyFromCAE} from './promotions.js?v=20261109-minimo-scotia';
+import {conventional,intelligent} from './finance.js?v=20261201-convenios';
+import {promotions,monthlyFromCAE} from './promotions.js?v=20261201-convenios';
 const form=document.querySelector('#form');
 const money=n=>new Intl.NumberFormat('es-CL',{style:'currency',currency:'CLP',maximumFractionDigits:0}).format(n);
 const chileDate=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Santiago',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
